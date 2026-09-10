@@ -1,0 +1,23 @@
+---
+title: "D2SC ICMAs"
+output: html_notebook
+author: "Sheya Singha"
+Date: "2026-09-03"
+
+# ICMA Sept 3 2026
+
+
+
+---
+
+```{r}
+plot(cars)
+```
+This plot shows that going at higher speeds typically have longer stopping distances, so there's positive correlation between speed and stopping distance.
+
+Add a new chunk by clicking the *Insert Chunk* button on the toolbar or by pressing *Cmd+Option+I*.
+
+When you save the notebook, an HTML file containing the code and output will be saved alongside it (click the *Preview* button or press *Cmd+Shift+K* to preview the HTML file). 
+
+The preview shows you a rendered HTML copy of the contents of the editor. Consequently, unlike *Knit*, *Preview* does not run any R code chunks. Instead, the output of the chunk when it was last run in the editor is displayed.
+

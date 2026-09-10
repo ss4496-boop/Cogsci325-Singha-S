@@ -1,0 +1,7 @@
+# History Files
+Rhistory
+Rapp.history
+scratch/*
+#session Data Files
+Rdata
+RDataTmp
